@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+/* =========================
+   BASE SCROLL BEHAVIOR
+========================= */
+html {
+  scroll-behavior: smooth;
+}
+
+/* =========================
+   SCROLL SNAP SYSTEM (APPLE STYLE)
+========================= */
+body {
+  margin: 0;
+  padding: 0;
+
+  background: #020617;
+  color: white;
+
+  font-family: "Poppins", sans-serif;
+
+  overflow-x: hidden;
+
+  cursor: none;
+
+  /* 🔥 scroll snap utama */
+  scroll-snap-type: y mandatory;
+
+  /* penting supaya snap tidak glitch di beberapa browser */
+  overscroll-behavior-y: none;
+}
+
+/* =========================
+   SECTION SNAP FIX
+   (biar semua section otomatis snap)
+========================= */
+section {
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+/* =========================
+   OPTIONAL: SMOOTHER EXPERIENCE
+========================= */
+* {
+  scroll-behavior: smooth;
+}
+
+/* =========================
+   ANTI JITTER FIX (IMPORTANT)
+========================= */
+html,
+body {
+  height: 100%;
+}
